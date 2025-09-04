@@ -1,0 +1,273 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+html,body{
+    height: 100%;
+    overflow-x: hidden;
+    background-image: url('images/Background\ image.jpg');
+}
+
+
+header {
+    background: brown; 
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 40px;
+}
+
+
+header h1 {
+    font-size: 20px;
+}
+
+header nav {
+    display: inline-block;
+    margin-left: 15px;
+}
+
+header nav a {
+    text-decoration: none;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 4px;
+}
+
+header nav a:hover {
+    background: #256028;
+}
+
+header nav:last-child a {
+    background: white;
+    color: #2e7d32;
+}
+
+div {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px;
+    min-height: 70vh;
+}
+
+.sidebar-left {
+    width: 50%;
+}
+
+.sidebar-left h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: blue;
+}
+.sidebar-left p{
+    font-size:x-large;
+    color:darkcyan;
+}
+
+.sidebar-right img {
+    max-width: 250px;
+    border-radius: 6px;
+}
+.sidebar-left .icon{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 0;
+    font-size: 2.5rem;
+
+}
+
+.icon .fa-brands:hover {
+    cursor: pointer;
+    color: goldenrod;
+}
+
+.icon a {
+    text-decoration: none;
+}
+
+.icon .fa-brands {
+    color: blue;
+    font-size: 2.5rem;
+    transition: color 0.3s ease;
+}
+
+div h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #2e7d32;
+}
+
+div ul {
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+div ul li {
+    background: #f9f9f9;
+    border-left: 5px solid #2e7d32;
+    padding: 15px 20px;
+    border-radius: 6px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+div ul li h3 {
+    color:blueviolet;
+}
+
+.skill_container {
+      background-color: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            max-width: 900px;
+            width: 90%;
+            margin: 0 auto
+}
+
+.skills-card {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+
+.skill {
+ background-color: #e9e9e9;
+            padding: 20px;
+            border-radius: 8px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            height: 200px; 
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+}
+
+.skill:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.skill h2 {
+    color: blueviolet;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.skill p {
+    color: #777;
+    font-size: 0.9em;
+    line-height: 1.6;
+}
+
+form {
+    padding: 40px;
+}
+
+form input,
+form textarea {
+    width: 300px;
+    padding: 8px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    display: block;
+}
+
+form input[type="submit"] {
+    background: goldenrod;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+form input[type="submit"]:hover {
+    background: #256028;
+}
+/* Contact Page Styles */
+.contact-container {
+    display: flex;
+    min-height: 85vh;
+}
+
+.contact-form-left {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    background-color: #f4f4f4;
+}
+
+.contact-image-right {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(#2e7d32, #256028);
+}
+
+.circle {
+    aspect-ratio: 1;
+    position: absolute;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.design .circle1 {
+    background: linear-gradient(blue, transparent 50%, darkcyan);
+    width: 38rem;
+    top: 50%;
+    left: 50%;
+}
+
+.design .circle2 {
+    background: goldenrod;
+    width: 30rem;
+    
+    background-image: url("images/Profile\ Photo.jpeg"); 
+    background-size: cover;
+    background-position: center;
+    border: 0.1rem solid whitesmoke;
+    box-shadow: 0 0 1rem white;
+    top: 50%;
+    left: 50%;
+    z-index: 10;
+}
+
+.contact-wrapper-right {
+    background: linear-gradient(gray, darkcyan);
+    flex-grow: 1;
+    position: relative;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.academic{
+     font-size: 28px;
+    margin-bottom: 20px;
+    color: blue;
+}
+
+
+/* Footer */
+footer {
+    background: brown;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
+
